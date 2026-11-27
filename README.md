@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=ZlothY&fontAlign=50&fontAlignY=40&desc=im%20just%20better&descAlign=50&descAlignY=60&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=375&color=5A0776&fontColor=FFFFFF&text=ZlothY&fontAlign=50&fontAlignY=40&desc=im%20just%20better&descAlign=50&descAlignY=60&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -21,10 +21,10 @@
 
 * 💻 mainly coding in **C#** and **Js**
 * 🌐 web backend/frontend stuff has been more fun than modding recently lowk
-* 🦍 gorilla tag modder
-* 🎮 plays too much vr, especially VRChat
+* 🔫 cheat developer
+* 🎮 addicted to cs2 and gta6
 * 🛠️ i just make random stuff cuz why not
-* ☕ powered mostly by energy drinks, bad decisions, boredom and friends
+* ☕ powered mostly by energy drinks, ligma, boredom and friends
 
 ---
 
